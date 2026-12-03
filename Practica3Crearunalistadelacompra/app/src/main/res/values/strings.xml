@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de la compra</string>
+    <string name="select_item">Seleccionar artículo</string>
+    <string name="item_name">Nombre del artículo</string>
+    <string name="quantity">Cantidad</string>
+    <string name="quantity_format">Cantidad: %1$d</string>
+    <string name="add_item">Añadir artículo</string>
+    <string name="add">Añadir</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="error_empty">Rellena todos los campos</string>
+    <string name="error_positive">La cantidad debe ser mayor que 0</string>
+    <string name="error_number">Introduce una cantidad válida</string>
+    <string name="added">Artículo añadido</string>
+    <string-array name="products">
+        <item>Otro artículo</item>
+        <item>Leche</item>
+        <item>Pan</item>
+        <item>Manzana</item>
+        <item>Huevos</item>
+    </string-array>
+</resources>
